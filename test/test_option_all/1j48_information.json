@@ -1,0 +1,66 @@
+{
+    "1j48": {
+        "uniprot_id": "Q06110",
+        "identifier": "CAGA_STRGL",
+        "ec_numbers": null,
+        "ligands": null,
+        "publications": {
+            "XXXXX": {
+                "doi": "",
+                "type": "",
+                "keywords": "",
+                "title": "Crystal Structure of Apo-C1027 and Computer Modeling Analysis of C1027 Chromophore- Protein Complex",
+                "authors": "Chen, Y.., Li, J.., Liu, Y.., Bartlam, M.., Gao, Y.., Jin, L.., Tang, H.., Shao, Y.., Zhen, Y.., Rao, Z..",
+                "journal": "To be published",
+                "volume": null,
+                "issue": null,
+                "year": null,
+                "pages": "-",
+                "citation_count": null,
+                "associated_entries": "1j48"
+            },
+            "1369059": {
+                "doi": "10.1271/bbb.56.1592",
+                "type": "article",
+                "keywords": "",
+                "title": "Cloning and nucleotide sequencing of the antitumor antibiotic C-1027 apoprotein gene.",
+                "authors": "Sakata N., Ikeno S., Hori M., Hamada M., Otani T.",
+                "journal": "Biosci. Biotechnol. Biochem.",
+                "volume": "56",
+                "issue": "",
+                "year": "1992",
+                "pages": "1592-1595",
+                "citation_count": null,
+                "associated_entries": ""
+            },
+            "1368692": {
+                "doi": "",
+                "type": "article",
+                "keywords": "",
+                "title": "Purification and primary structure of C-1027-AG, a selective antagonist of antitumor antibiotic C-1027, from Streptomyces globisporus.",
+                "authors": "Otani T., Yasuhara T., Minami Y., Shimazu T., Zhang R., Xie M.Y.",
+                "journal": "Agric. Biol. Chem.",
+                "volume": "55",
+                "issue": "",
+                "year": "1991",
+                "pages": "407-417",
+                "citation_count": null,
+                "associated_entries": ""
+            },
+            "8504075": {
+                "doi": "10.1021/bi00072a008",
+                "type": "article",
+                "keywords": "",
+                "title": "Some characteristics of DNA strand scission by macromolecular antitumor antibiotic C-1027 containing a novel enediyne chromophore.",
+                "authors": "Sugiura Y., Matsumoto T.",
+                "journal": "Biochemistry",
+                "volume": "32",
+                "issue": "",
+                "year": "1993",
+                "pages": "5548-5553",
+                "citation_count": null,
+                "associated_entries": ""
+            }
+        }
+    }
+}

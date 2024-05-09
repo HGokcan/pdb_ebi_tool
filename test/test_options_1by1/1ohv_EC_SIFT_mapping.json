@@ -1,0 +1,108 @@
+{
+    "1ohv": {
+        "2.6.1.19": {
+            "reaction": "4-aminobutanoate + 2-oxoglutarate = succinate semialdehyde + L-glutamate",
+            "systematic_name": "4-aminobutanoate:2-oxoglutarate aminotransferase",
+            "accepted_name": "4-aminobutyrate--2-oxoglutarate transaminase",
+            "synonyms": [
+                "4-aminobutyrate aminotransferase",
+                "4-aminobutyrate--2-ketoglutarate aminotransferase",
+                "4-aminobutyrate--2-oxoglutarate aminotransferase",
+                "4-aminobutyrate-2-oxoglutarate transaminase",
+                "4-aminobutyric acid 2-ketoglutaric acid aminotransferase",
+                "4-aminobutyric acid aminotransferase",
+                "Aminobutyrate aminotransferase",
+                "Aminobutyrate transaminase",
+                "Beta-alanine aminotransferase",
+                "Beta-alanine--oxoglutarate aminotransferase",
+                "Beta-alanine--oxoglutarate transaminase",
+                "GABA aminotransferase",
+                "GABA transaminase",
+                "GABA transferase",
+                "GABA--2-oxoglutarate aminotransferase",
+                "GABA--2-oxoglutarate transaminase",
+                "GABA--alpha-ketoglutarate aminotransferase",
+                "GABA--alpha-ketoglutarate transaminase",
+                "GABA--alpha-ketoglutaric acid transaminase",
+                "GABA--alpha-oxoglutarate aminotransferase",
+                "GABA--oxoglutarate aminotransferase",
+                "GABA--oxoglutarate transaminase",
+                "GabT",
+                "Gamma-amino-N-butyrate transaminase",
+                "Gamma-aminobutyrate aminotransaminase",
+                "Gamma-aminobutyrate transaminase",
+                "Gamma-aminobutyrate--alpha-ketoglutarate aminotransferase",
+                "Gamma-aminobutyrate--alpha-ketoglutarate transaminase",
+                "Gamma-aminobutyrate:alpha-oxoglutarate aminotransferase",
+                "Gamma-aminobutyric acid aminotransferase",
+                "Gamma-aminobutyric acid pyruvate transaminase",
+                "Gamma-aminobutyric acid transaminase",
+                "Gamma-aminobutyric acid--2-oxoglutarate transaminase",
+                "Gamma-aminobutyric acid--alpha-ketoglutarate transaminase",
+                "Gamma-aminobutyric acid--alpha-ketoglutaric acid aminotransferase",
+                "Gamma-aminobutyric transaminase",
+                "Glutamate--succinic semialdehyde transaminase"
+            ],
+            "mappings": [
+                {
+                    "chain_id": "A",
+                    "entity_id": 1,
+                    "struct_asym_id": "1"
+                },
+                {
+                    "chain_id": "B",
+                    "entity_id": 1,
+                    "struct_asym_id": "1"
+                },
+                {
+                    "chain_id": "C",
+                    "entity_id": 1,
+                    "struct_asym_id": "1"
+                },
+                {
+                    "chain_id": "D",
+                    "entity_id": 1,
+                    "struct_asym_id": "1"
+                }
+            ],
+            "identifier": "4-aminobutyrate--2-oxoglutarate transaminase"
+        },
+        "2.6.1.22": {
+            "reaction": "(S)-3-amino-2-methylpropanoate + 2-oxoglutarate = 2-methyl-3-oxopropanoate + L-glutamate",
+            "systematic_name": "(S)-3-amino-2-methylpropanoate:2-oxoglutarate aminotransferase",
+            "accepted_name": "(S)-3-amino-2-methylpropionate transaminase",
+            "synonyms": [
+                "(S)-3-amino-2-methylpropionate aminotransferase",
+                "Beta-aminobutyric transaminase",
+                "Beta-aminoisobutyrate-alpha-ketoglutarate transaminase",
+                "L-3-aminoisobutyrate aminotransferase",
+                "L-3-aminoisobutyrate transaminase",
+                "L-3-aminoisobutyric aminotransferase",
+                "L-AIBAT"
+            ],
+            "mappings": [
+                {
+                    "chain_id": "A",
+                    "entity_id": 1,
+                    "struct_asym_id": "1"
+                },
+                {
+                    "chain_id": "B",
+                    "entity_id": 1,
+                    "struct_asym_id": "1"
+                },
+                {
+                    "chain_id": "C",
+                    "entity_id": 1,
+                    "struct_asym_id": "1"
+                },
+                {
+                    "chain_id": "D",
+                    "entity_id": 1,
+                    "struct_asym_id": "1"
+                }
+            ],
+            "identifier": "(S)-3-amino-2-methylpropionate transaminase"
+        }
+    }
+}

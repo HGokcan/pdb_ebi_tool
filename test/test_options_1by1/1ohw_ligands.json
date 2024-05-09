@@ -1,0 +1,22 @@
+{
+    "1ohw": {
+        "PLP": {
+            "chem_comp_name": "PYRIDOXAL-5'-PHOSPHATE",
+            "carbohydrate_polymer": false,
+            "cofactor": true,
+            "cofactor_class": "Pyridoxal 5'-phosphate"
+        },
+        "VIG": {
+            "chem_comp_name": "4-AMINO HEXANOIC ACID",
+            "carbohydrate_polymer": false,
+            "cofactor": false,
+            "cofactor_class": ""
+        },
+        "FES": {
+            "chem_comp_name": "FE2/S2 (INORGANIC) CLUSTER",
+            "carbohydrate_polymer": false,
+            "cofactor": false,
+            "cofactor_class": ""
+        }
+    }
+}
