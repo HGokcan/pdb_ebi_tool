@@ -1,6 +1,6 @@
     Usage:
     
-    to search cofactor PLP which is annotated with different 3 letter codes in pdb
+    to search cofactor PLP (and derivatives) which is annotated with different 3 letter codes in pdb
        python pdb_ebi_tools.py --search cofactor --organic plp --ctype letter --silent
  
     to search pdb files containing a compound which is annotated as plp
